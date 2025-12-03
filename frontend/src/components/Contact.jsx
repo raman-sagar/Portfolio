@@ -21,7 +21,7 @@ export const Contact = () => {
     };
     try {
       const res = await axios.post(
-        "https://portfolio-backend-8rqn.onrender.com/post",
+        "https://portfolio-backend-mr0a.onrender.com/post",
         userInfo
       );
       console.log(res.data);
