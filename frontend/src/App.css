@@ -1,0 +1,85 @@
+.carousel {
+  display: flex;
+  width:100%;
+  gap: 1em;
+  margin-top: 1em ;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  anchor-name: --carousel;
+  scroll-snap-type: x mandatory;
+  scroll-marker-group: after;
+  scrollbar-color:rgba(255, 192, 203, 0.555) rgba(173, 216, 230, 0.205);
+}
+.carousel::scroll-marker-group {
+  display: flex;
+  justify-content: center;
+  gap: 0.5em;
+}
+
+.card::scroll-marker {
+  content: "";
+  height: 1em;
+  width: 1em;
+  background-color: rgb(149, 199, 113);
+  border-radius: 50%;
+}
+
+.card::scroll-marker:target-current {
+  background-color: purple;
+}
+
+.carousel::-webkit-scrollbar {
+  display: none;
+  
+}
+
+.carousel::scroll-button(right),
+.carousel::scroll-button(left) {
+  content: "→";
+  border: none;
+  background-color: purple;
+  font-size: 1em;
+  color: white;
+  width: 50px;
+  height: 30px;
+  border-radius: 50%;
+  padding-bottom: 0.1em;
+  cursor: pointer;
+  position: fixed;
+  position-anchor: --carousel;
+  position-area: right center;
+  translate: -50%;
+}
+
+.carousel::scroll-button(left) {
+  content: "←";
+  position: fixed;
+  position-anchor: --carousel;
+  position-area: left center;
+  translate: 50%;
+}
+
+.carousel::scroll-button(right):disabled,
+.carousel::scroll-button(left):disabled {
+  opacity: 0.5;
+  cursor: auto;
+}
+
+.card {
+  flex: 0 0 20em;
+  aspect-ratio: 5/3;
+  background-color: rgba(255, 192, 203, 0.555);
+  padding: 1em;
+  border-radius: 0.5em;
+  text-align: justify;
+  scroll-snap-align: start;
+}
+.card:hover{
+  background-color: aqua;
+  cursor: pointer;
+}
+@media screen and (max-width: 500px) {
+  .card {
+    flex: 0 0 100%;
+  }
+}

@@ -1,4 +1,3 @@
-
 export const About = () => {
   return (
     <>
@@ -18,7 +17,7 @@ export const About = () => {
           , a passionate web developer with a keen eye
           <span className="underline decoration-2 decoration-dotted decoration-purple-600 text-violet-900 cursor-grab">
             {" "}
-            frontend development
+            MERN Development
           </span>
           . With a background in{" "}
           <span className="underline decoration-2 decoration-dotted decoration-purple-600 text-violet-900 cursor-grab">
@@ -55,7 +54,7 @@ export const About = () => {
         <span className="text-violet-700">
           Proficient in{" "}
           <span className="underline decoration-2 decoration-dotted decoration-purple-600 text-violet-900 cursor-grab">
-            JavaScript and React
+            MERN Satck
           </span>{" "}
           Experienced with Web development Tools/Technologies. Strong grasp of
           Web Design Principles/Concepts. Excellent problem-solving skills.
@@ -67,7 +66,7 @@ export const About = () => {
           Professional Experience
         </h1>
         <div className="text-violet-700">
-          First of all, I am a Fresher.Despite this, I have completed six mega{" "}
+          I have done internship in Unified Mentor Company (Dehli).Internship duration was 1 month. In internship ,I explored HTML,CSS,JS and Firebase ,React ...etc.I submitted two mega projects at the end of my internship.I have completed some mega{" "}
           <a
             href="https://github.com/raman-sagar"
             target="_blank"
@@ -75,8 +74,8 @@ export const About = () => {
           >
             projects
           </a>{" "}
-          and almost 20+ mini projects using JavaScript and React.So,I have
-          almost strong command on JavaScript and React.But this is not enough.
+           using MENR Stack and almost 20+ mini projects using JavaScript and React.So,I have
+          almost strong command on MERN Stack.But this is not enough.I need to upskill myself further in the MERN Stack field.
           <p>
             If you give me a chance to work in your company,I will gain more
             experience and take your company to heights.
@@ -101,14 +100,13 @@ export const About = () => {
         </h1>
         <p className="text-violet-700">
           My mission is to leverage my skills and creativity to deliver
-          innovative{" "}
+          innovative solutions in{" "}
           <span className="underline decoration-2 decoration-dotted decoration-purple-600 text-violet-900 cursor-grab">
-            JavaScript and React{" "}
-          </span>
-          solutions that exceed client expectations and contribute positively to
-          the digital landscape. I am committed to continuous learning and
-          growth, always seeking new challenges and opportunities to expand my
-          horizons.
+            MERN Stack{" "}
+          </span>{" "}
+          that exceed client expectations and contribute positively to the
+          digital landscape. I am committed to continuous learning and growth,
+          always seeking new challenges and opportunities to expand my horizons.
         </p>
       </div>
     </>

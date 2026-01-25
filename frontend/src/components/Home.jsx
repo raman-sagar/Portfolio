@@ -3,8 +3,6 @@ import { SiIndeed } from "react-icons/si";
 import { FaWhatsapp } from "react-icons/fa";
 import { FaInstagram } from "react-icons/fa";
 import { FaGithubSquare } from "react-icons/fa";
-
-
 import { FaHtml5 } from "react-icons/fa";
 import { IoLogoCss3 } from "react-icons/io";
 import { RiJavascriptFill } from "react-icons/ri";
@@ -15,8 +13,7 @@ import { DiMongodb } from "react-icons/di"; //<DiMongodb />
 import { SiExpress } from "react-icons/si"; //<SiExpress />
 import { ReactTyped } from "react-typed";
 import { FaNode } from "react-icons/fa"; //<FaNode />
-import pic from "../../public/profile1.jpg";
-
+import pic from "/public/profile1.jpg";
 
 export const Home = () => {
   return (
@@ -41,25 +38,20 @@ export const Home = () => {
                 loop={true}
               />
             </div>
-
             <div className="text-base tracking-wider text-fuchsia-600 md:text-medium text-justify">
               <br />
-              Hello, I'm Raman Sagar, a passionate web developer with a keen eye
-              frontend development. With a background in computer science, I
-              strive to create impactful and visually stunning website solutions
-              that leave a lasting impression. Proficient in JavaScript and
-              React Experienced with Web development Tools/Technologies. Strong
-              grasp of Web Design Principles/Concepts. Excellent problem-solving
-              skills. Effective communicator and collaborator. My mission is to
-              leverage my skills and creativity to deliver innovative JavaScript
-              and React solutions that exceed client expectations and contribute
-              positively to the digital landscape. I am committed to continuous
-              learning and growth, always seeking new challenges and
-              opportunities to expand my horizons.
-              <p>
-                If you give me a chance to work in your company,I will gain more
-                experience and take your company to heights.
-              </p>
+              Hello, I'm Raman Sagar, A dynamic and results-driven web developer
+              with expertise in React.js, NodeJS, and ExpressJS to create
+              seamless user experiences. Proficient in modern frontend
+              technologies including Bootstrap5, Tailwind CSS, and HTML5,
+              ensuring visually appealing and responsive designs. Skilled in
+              back-end development with MongoDB and ExpressJS, optimizing
+              database performance and management. Strong understanding of CSS3
+              and JavaScript to enhance functionality and interactivity. Adept
+              in utilizing Microsoft Office for project management and
+              collaboration. Passionate about leveraging cutting-edge
+              technologies to drive innovation and deliver high-quality web
+              applications
             </div>
             <br></br>
 
@@ -122,11 +114,11 @@ export const Home = () => {
                   />
                   <BiLogoTailwindCss className="text-xl md:text-3xl text-blue-400 hover:scale-110 duration-200 rounded-full -[2px] cursor-pointer" />
                   <RiJavascriptFill className="text-xl md:text-3xl text-amber-300 hover:scale-110 duration-200 rounded-full -[2px] cursor-pointer" />
-                 
+
                   <DiMongodb className="text-xl md:text-3xl text-emerald-700 hover:scale-110 duration-200 rounded-full -[2px] cursor-pointer" />
                   <SiExpress className="text-xl md:text-3xl text-red-900 hover:scale-110 duration-200 rounded-full -[2px] cursor-pointer" />
                   <FaReact className="text-xl md:text-3xl text-sky-400 hover:scale-110 duration-200 rounded-full -[2px] cursor-pointer" />
-                   <FaNode className="text-xl md:text-3xl text-green-500 hover:scale-110 duration-200 rounded-full -[2px] cursor-pointer" />
+                  <FaNode className="text-xl md:text-3xl text-green-500 hover:scale-110 duration-200 rounded-full -[2px] cursor-pointer" />
                 </div>
               </div>
             </div>

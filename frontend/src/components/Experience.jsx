@@ -1,10 +1,10 @@
-import html from "../../public/html.png";
-import css from "../../public/css.jpg";
-import tailwind from "../../public/tailwind.png";
-import bootstrap from "../../public/Bootstrap.png";
-import js from "../../public/javascript.png";
-import react from "../../public/reactjs.png";
-import mern from "../../public/mern-stack.jpeg";
+import html from "/public/html.png";
+import css from "/public/css.jpg";
+import tailwind from "/public/tailwind.png";
+import bootstrap from "/public/Bootstrap.png";
+import js from "/public/javascript.png";
+import react from "/public/reactjs.png";
+import mern from "/public/mern-stack.jpeg";
 
 export const Experience = () => {
   const cardItem = [

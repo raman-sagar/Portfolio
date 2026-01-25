@@ -2,7 +2,7 @@ import { Link } from "react-scroll";
 import { useState } from "react";
 import { IoMdClose } from "react-icons/io";
 import { IoMenu } from "react-icons/io5";
-import pic from "../../public/photo.avif";
+import pic from "/public/photo.avif";
 export const Navbar = () => {
   const [menu, setMenu] = useState(true);
   const navItems = [

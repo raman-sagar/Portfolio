@@ -4,7 +4,11 @@
 body {
   font-family: "Poppins" sans-serif;
 }
-
+@layer utilities {
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
 @layer components {
   .portFolio {
     @apply text-center md:text-start text-xl md:text-2xl font-extrabold tracking-wider bg-linear-to-r from-emerald-500 via-rose-400 to-purple-500 bg-clip-text text-transparent;
@@ -19,8 +23,19 @@ body {
   .code-button {
     @apply inline-block m-2 px-2 py-1 font-semibold bg-green-900 text-white rounded-md cursor-pointer hover:bg-green-600 active:bg-pink-800;
   }
-
-  .cardText{
-    @apply h-40 overflow-y-auto px-2 py-1 font-sans whitespace-pre-line text-indigo-800 border-2 border-emerald-500 hover:border-pink-400 rounded-lg overscroll-contain
+  .submitButton {
+    @apply flex justify-center w-full md:w-110 px-2 py-1 font-semibold bg-green-400 text-fuchsia-500 border-2 border-cyan-600 rounded-md cursor-pointer hover:bg-green-600 hover:scale-105 duration-300 active:bg-purple-500 disabled:bg-gray-500 disabled:cursor-not-allowed disabled:scale-none disabled:border-none disabled:text-emerald-500;
+  }
+  .cardText {
+    @apply h-40 overflow-y-auto px-2 py-1 font-sans whitespace-pre-line text-indigo-800 border-2 border-emerald-500 hover:border-pink-400 rounded-lg overscroll-contain;
+  }
+  .input-label {
+    @apply block my-1 font-medium text-indigo-500;
+  }
+  .input-field {
+    @apply w-full text-slate-600 focus:outline-emerald-400 focus:bg-neutral-500 focus:text-emerald-400 font-semibold  md:w-110 py-1 px-2 outline-2 bg-white outline-gray-400 rounded;
+  }
+  .errors {
+    @apply text-red-500 relative -top-[10px];
   }
 }

@@ -5,7 +5,7 @@ import { Portfolio } from "./components/Portfolio";
 import { Experience } from "./components/Experience";
 import { Footer } from "./components/Footer";
 import { Contact } from "./components/Contact";
-import { Toaster } from "react-hot-toast";
+import { ToastContainer,Bounce, toast } from 'react-toastify';
 
 function App() {
   return (
@@ -24,7 +24,19 @@ function App() {
         <Contact />
         <Footer />
       </div>
-      <Toaster />
+      <ToastContainer
+        position="top-center"
+        autoClose={5000}
+        hideProgressBar={false}
+        newestOnTop={false}
+        closeOnClick={false}
+        rtl={false}
+        pauseOnFocusLoss
+        draggable
+        pauseOnHover
+        theme="colored"
+        transition={Bounce}
+      />
     </>
   );
 }

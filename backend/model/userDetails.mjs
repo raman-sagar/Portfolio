@@ -1,10 +1,10 @@
 import mongoose from "mongoose";
 
 const userSchema = new mongoose.Schema({
-  name: { type: String, trim: true, lowercase: true, required: true },
-  email: { type: String, trim: true, required: true, unique: true },
+  username: { type: String, trim: true, lowercase: true,},
+  email: { type: String, trim: true,unique: true },
   date: { type: Date, default: Date.now },
-  message: { type: String, required: true, minLength: 10, maxLenght: 1000 },
+  message: { type: String, required: true,},
 });
 
 export const collection = mongoose.model("sender", userSchema);
