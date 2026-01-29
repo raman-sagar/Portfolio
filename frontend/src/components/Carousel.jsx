@@ -41,7 +41,7 @@ export const Carousel = () => {
       To understand the working of this project.
       Click On 'Run Code' Button to run the Project. 
       Click On 'Source Code' Button to view the source code. `,
-      runURL: "https://shopincard9389.netlify.app/cart",
+      runURL: "https://shopingcard9389.netlify.app/",
       sourceURL: "https://github.com/raman-sagar/React-Projects",
     },
     {
